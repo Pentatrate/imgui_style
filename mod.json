@@ -1,0 +1,8 @@
+{
+	"id": "imgui_style",
+	"name": "Imgui Style",
+	"version": "1.0.0",
+	"author": "Pentatrate",
+	"description": "Allows editing and managing different imgui styles.",
+	"config": {}
+}
