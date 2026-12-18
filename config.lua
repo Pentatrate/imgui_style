@@ -3,7 +3,10 @@ local configHelpers = utilitools.configHelpers
 if configHelpers.setMod(mod) then return end
 
 configHelpers.input("tooltips")
+configHelpers.input("editorMenu")
+imgui.Separator()
 configHelpers.presets.menuButtons()
+imgui.Separator()
 configHelpers.presets.updateOptions()
 imgui.Separator()
 if imgui.Button("Style Manager##imguiStyle") then
@@ -94,3 +97,4 @@ if imgui.Button("Style Manager##imguiStyle") then
 		}
 	})
 end
+configHelpers.treeNode("Style Editor", function() imgui.ShowStyleEditor(imgui.GetStyle()) end)
