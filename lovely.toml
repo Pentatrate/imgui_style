@@ -54,3 +54,13 @@ end'''
 position = "before"
 target = "states/Editor.lua"
 times = 1
+
+# Save configs ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== =====
+[[patches]]
+[patches.pattern]
+match_indent = true
+pattern = '''self:leave()'''
+payload = '''utilitools.config.save(mods.imgui_style)'''
+position = "before"
+target = "states/Editor.lua"
+times = 2
